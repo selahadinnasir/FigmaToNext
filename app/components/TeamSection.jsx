@@ -71,8 +71,8 @@ export default function TeamSection() {
             <div className="flex h-[64] mb-4 relative">
               <div className="absolute top-0 right-0 ">
                 <Image
+                  alt={member.name}
                   src="/logos/linkedin.svg"
-                  alt={member.icon}
                   width={24}
                   height={24}
                 />

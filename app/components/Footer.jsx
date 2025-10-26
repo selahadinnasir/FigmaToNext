@@ -90,7 +90,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Row — Copyright & Privacy */}
-        <div className="flex flex-col  md:flex-row items-start mt-10 text-xs text-gray-400 gap-2">
+        {/* <div className="flex flex-col  md:flex-row items-start mt-10 text-xs text-gray-400 gap-2">
           <p>© 2023 Positivus. All Rights Reserved.</p>
           <Link
             href="#"
@@ -98,6 +98,38 @@ export default function Footer() {
           >
             Privacy Policy
           </Link>
+        </div> */}
+        {/* Bottom Row — Copyright & Privacy */}
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between mt-2 text-xs text-gray-400 gap-3  pt-4">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center gap-2">
+            <p>© 2023 Positivus. All Rights Reserved.</p>
+            <Link
+              href="#"
+              className="hover:text-[#C1FF72] transition-colors sm:ml-3"
+            >
+              Privacy Policy
+            </Link>
+          </div>
+
+          {/* Figma Design Reference */}
+          <div className="bg-[#C1FF72]  flex items-center gap-2 text-black hover:transparent-900 rounded-sm p-4 transition-colors">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              className="w-8 h-8"
+            >
+              <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm1 14h-2v-4H8l4-6v4h3l-4 6z" />
+            </svg>
+            <Link
+              href="https://www.figma.com/design/zXBMrPT3F5P398W2ixAnjr/Positivus-Landing-Page-Design--Community---Copy-?node-id=330-762&p=f&t=g4Kytx6jYyf42peZ-0"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline text-xl underline-offset-2"
+            >
+              View Figma Design
+            </Link>
+          </div>
         </div>
       </footer>
     </section>
